@@ -35,7 +35,7 @@
 
 
 
-![Updated](https://img.shields.io/badge/updated-July%202026-informational?style=flat-square)
+![Updated](https://img.shields.io/badge/updated-December%202026-informational?style=flat-square)
 
 
 
@@ -49,11 +49,11 @@
 
 ## ⚡ The short version
 
-> **Two laws share the "Chat Control" nickname.** The mild one (**1.0**) came back on **9 July 2026**: it lets platforms *voluntarily* scan **unencrypted** messages for known abuse images, until **3 April 2028**. The dangerous one (**2.0**), mandatory scanning that reaches *inside* your encrypted apps via **client-side scanning**, is **not law yet**. Talks resume **September 2026**.
+> **Two laws share the "Chat Control" nickname.** The mild one (**1.0**) came back on **9 July 2026**: it lets platforms *voluntarily* scan **unencrypted** messages for known abuse images, until **3 April 2028**. The dangerous one (**2.0**), mandatory scanning that reaches *inside* your encrypted apps via **client-side scanning**, is **not law yet**. After six failed negotiation rounds, the seventh and possibly final trilogue is scheduled for **8 December 2026**.
 >
 > Here's the part the headlines miss: **the scanning technology 2.0 needs is already running on your phone today**, just pointed at something harmless for now. So "end-to-end encryption protects me" is only true until the thing doing the scanning sits *before* the encryption, on your device. That's not paranoia; it already ships (see Part 1).
 >
-> **500+ of the world's leading security scientists say this approach is technically infeasible, trivially evaded by actual criminals, and a danger to democracy.** Real-world data backs them: the overwhelming majority of machine-flagged reports are *not even criminally relevant*.
+> **660+ of the world's leading security scientists and researchers (35 countries) signed a new open letter in December 2026 against it. Earlier letters already said this approach is technically infeasible, trivially evaded by actual criminals, and a danger to democracy.** Real-world data backs them: the overwhelming majority of machine-flagged reports are *not even criminally relevant*.
 >
 > Protecting children is not the same as scanning everyone. This guide shows the alternative that **actually works**: strong privacy for adults, and **targeted, parent-led protection** for kids.
 
@@ -65,7 +65,7 @@
 
 **🟡 Chat Control 1.0 (active now).** A temporary exception to EU privacy rules (Regulation 2021/1232). It **permits, not requires**, providers to scan **unencrypted** content (Gmail, iCloud Mail, Instagram/Messenger DMs, Discord DMs, Snapchat, Skype, Xbox) for *already-known* abuse images, using hash matching. Re-approved 9 July 2026, runs to 3 April 2028. End-to-end encrypted apps were formally carved out.
 
-**🔴 Chat Control 2.0 (the CSA Regulation): proposed, not law.** The *permanent, mandatory* version. In its most aggressive form it pushes providers toward **client-side scanning (CSS)**: software that inspects your messages **on your own device, before they're encrypted**. That punches straight through end-to-end encryption. Five negotiation rounds have failed; the EU Council's own legal advisors warned in June 2026 it likely breaches **Article 7 of the EU Charter**. Signal has said it will **leave the EU** rather than implement it.
+**🔴 Chat Control 2.0 (the CSA Regulation): proposed, not law.** The *permanent, mandatory* version. In its most aggressive form it pushes providers toward **client-side scanning (CSS)**: software that inspects your messages **on your own device, before they're encrypted**. That punches straight through end-to-end encryption. Six negotiation rounds have failed so far, and the next trilogue is set for **8 December 2026**; the EU Council's own legal advisors warned in June 2026 it likely breaches **Article 7 of the EU Charter**. Signal has said it will **leave the EU** rather than implement it.
 
 ## ⚠️ The uncomfortable truth: client-side scanning is already being normalized
 
@@ -82,7 +82,7 @@ This isn't fringe opinion. It's the consensus of the people who *built* modern c
 
 **"Bugs in Our Pockets" (2021, updated 2024):** fifteen of the most eminent names in the field (Hal Abelson, Ross Anderson, Ron Rivest, Bruce Schneier, Whitfield Diffie, Carmela Troncoso and others) concluded that client-side scanning, *by its very nature*, creates serious security and privacy risks for all of society, while the help it gives law enforcement is at best problematic. It can **fail, be evaded, and be abused**, and once the scanner sits in your OS it has the same reach as spyware: it can be repurposed to watch anything.
 
-**500+ scientists across 34 countries (open letters 2023 to 2025)**, including Bart Preneel (KU Leuven) and Carmela Troncoso (EPFL), called the plan **technically infeasible**. Their core findings:
+**500+ scientists across 34 countries (open letters 2023 to 2025), joined by 660+ researchers from 35 countries in December 2026**, including Bart Preneel (KU Leuven) and Carmela Troncoso (EPFL), called the plan **technically infeasible**. Their core findings:
 
 - 🎯 **The error rates are impossible at scale.** State-of-the-art detectors produce unacceptable false-positive and false-negative rates. Applied to hundreds of millions of users, that means **millions of innocent people wrongly flagged**, and investigators buried in noise.
 - 🕳️ **It doesn't catch the criminals.** Hash matching only finds *already-known* images; it's blind to new or AI-generated material. And detectors are **trivially evaded**: a criminal makes a tiny modification and slips through. So it fails at its one job while surveilling everyone else.
@@ -219,6 +219,10 @@ This model (**detect danger, don't record everything**) is exactly the principle
 
 > ⚠️ **A crucial nuance for parents:** the safest adult messengers in Part 2 (Signal, SimpleX…) are **end-to-end encrypted and cannot be monitored**. That's the whole point of them. So for a *young child*, the answer is **not** "install Signal." It's **device + network controls + age-appropriate accounts + honest conversation**. As they mature, you loosen the controls and lean on trust. Encryption is a tool for autonomy, and you grant it as autonomy is earned.
 
+## 🕵️ Teach your kids to spot the tricks
+
+Controls only go so far. Kids also need to *recognise* what a groomer, scammer or fake profile looks like. **[Trickspotter](https://trickspotter.org)** is a free, ad-free, game-style online-safety guide for ages 9+ (levels and badges, available in English, Dutch, German, French and Spanish, currently in beta). Teaching children to spot manipulation is protection that works without scanning anyone's private messages.
+
 ## 🧠 The bridge back to Part 1
 
 Notice what Layers 1 to 4 have in common: they protect a **specific child**, chosen by a **specific parent**, at a **proportionate** level, and none of them requires scanning **everyone else's** private messages. That's the entire argument. **Child safety and universal privacy are not enemies.** The failure of Chat Control isn't that it tries to protect kids. It's that it does so by treating 450 million Europeans as suspects, while barely touching the criminals it claims to target. There is a better way, and it starts at home.
@@ -240,6 +244,7 @@ Notice what Layers 1 to 4 have in common: they protect a **specific child**, cho
 - [ ] **Teen Accounts** on Instagram/Meta; **Discord Family Center** + DMs restricted to friends
 - [ ] Considered **Bark** as an alert-based safety net for older teens
 - [ ] Blocked random-chat apps; had the honest conversation
+- [ ] Played through **[Trickspotter](https://trickspotter.org)** together with your child
 
 ---
 
@@ -249,17 +254,19 @@ Notice what Layers 1 to 4 have in common: they protect a **specific child**, cho
 - **Patrick Breyer** (tracks every vote). https://www.patrick-breyer.de/en/
 - **EDRi** (European Digital Rights). https://edri.org
 - **The scientists' open letters.** https://csa-scientist-open-letter.org
-- Contact **your MEPs** before the **September 2026** trilogue on Chat Control 2.0.
+- Follow the **8 December 2026** trilogue on Chat Control 2.0 and contact **your MEPs**: the final text is decided in closed-door talks, so pressure before and after matters.
 
 ---
 
-## 🔗 Related project
+## 🔗 Related projects
+
+**[Trickspotter](https://trickspotter.org)**: online-safety game for kids and teens.
 
 For a far larger, categorised catalogue of privacy-respecting apps and services, see the companion repo: **[Freedom Apps Privacy](https://github.com/freedomappsprivacy/Freedom-apps-privacy)**.
 
 ## ⚠️ Disclaimer
 
-Educational information about **lawful privacy and child-safety tools**, not legal advice, and not a guide to evading legitimate, targeted criminal investigation. Using end-to-end encryption is legal across the EU. Laws and app details change fast; **verify current status before relying on anything here.** Figures and dates reflect reporting available in **July 2026**.
+Educational information about **lawful privacy and child-safety tools**, not legal advice, and not a guide to evading legitimate, targeted criminal investigation. Using end-to-end encryption is legal across the EU. Laws and app details change fast; **verify current status before relying on anything here.** Figures and dates reflect reporting available in **December 2026**.
 
 ## 📚 Key sources
 
@@ -267,6 +274,7 @@ Educational information about **lawful privacy and child-safety tools**, not leg
 - Open letters of 300 to 500+ scientists (2023 to 2025), csa-scientist-open-letter.org
 - Meta & Apple on-device detection: Meta Help Center / newsroom; Apple via WIRED, MacRumors, AppleInsider
 - Vote mechanics July 2026: Euronews, The Register, byteiota, Brussels Signal, Patrick Breyer
+- Trilogue schedule and December 2026 open letter: netzpolitik.org, chat-kontrolle.eu, EDRi
 - Provider docs: Signal, Molly, SimpleX, Threema, Element, Briar, Proton, Tuta, Cryptomator, rclone, NextDNS, Discord Family Center, Bark
 
 ## 🤝 Contributing
