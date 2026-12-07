@@ -41,9 +41,21 @@
 
 <br>
 
-**Three parts:** &nbsp; 🧠 [Part 1: What it is & why it fails](#-part-1-what-chat-control-is-and-why-the-experts-say-it-doesnt-work) &nbsp;•&nbsp; 🔐 [Part 2: Adults, reclaim privacy](#-part-2-for-adults-reclaim-your-privacy) &nbsp;•&nbsp; 👪 [Part 3: Parents, protect your kids](#-part-3-for-parents-protect-your-kids-yourself)
+**Five parts:** &nbsp; 🧠 [1: What it is & why it fails](#-part-1-what-chat-control-is-and-why-the-experts-say-it-doesnt-work) &nbsp;•&nbsp; 💪 [2: Why real child protection works better](#-part-2-protecting-children-works-better-without-mass-surveillance) &nbsp;•&nbsp; 🔐 [3: Adults, reclaim privacy](#-part-3-for-adults-reclaim-your-privacy) &nbsp;•&nbsp; 👪 [4: Parents and kids](#-part-4-for-parents-and-kids-protect-yourselves) &nbsp;•&nbsp; 📣 [5: Take action now](#-part-5-take-action-now)
 
 </div>
+
+---
+
+## 🚨 Latest (7 December 2026)
+
+**Tomorrow, Tuesday 8 December 2026, the EU holds the seventh and possibly final trilogue on Chat Control 2.0.** The talks are closed-door and no outcome is public yet.
+
+- **EU governments (Council)** want "voluntary" scanning of private messages to become **permanent**. A leaked, unconfirmed Council text reportedly lets an **administrative authority instead of a judge** order scans for up to **24 months**, and does **not rule out client-side scanning** of encrypted chats.
+- **The Parliament** wants scan orders only on a **judge's order**, aimed at specific suspects or groups, and no mass scanning.
+- **664 researchers from 35 countries** signed a new open letter (1 December 2026) warning that detection technology is too error-prone to work at scale.
+- Ireland holds the Council presidency until **31 December**, so there is pressure to close a deal now.
+- **Any deal is only provisional.** It still needs approval by the Council ambassadors, Parliament's civil liberties committee, a Parliament plenary vote, and final Council adoption. That is more chances to push back: see [Part 5](#-part-5-take-action-now).
 
 ---
 
@@ -106,11 +118,35 @@ This isn't fringe opinion. It's the consensus of the people who *built* modern c
 
 Because blanket scanning is *cheap and comfortable for governments*: it outsources the work to tech companies and quietly expands surveillance infrastructure. Real child protection (targeted investigation of actual suspects, fast removal of known material, properly funded police, prevention and education) is **harder work**. Mass surveillance is the illusion of safety, not the substance of it.
 
-> **Bottom line:** you don't have to choose between children and encryption. The experts, the courts, the European Parliament's own position, and survivors all point the same way: **targeted** protection, not **universal** scanning. Parts 2 and 3 are what that looks like in practice.
+> **Bottom line:** you don't have to choose between children and encryption. The experts, the courts, the European Parliament's own position, and survivors all point the same way: **targeted** protection, not **universal** scanning. Parts 2 to 4 are what that looks like in practice.
 
 ---
 
-# 🔐 Part 2: For adults, reclaim your privacy
+# 💪 Part 2: Protecting children works better without mass surveillance
+
+Nobody serious argues that children should be left unprotected. The question is **what actually protects them**. The evidence points away from scanning everyone.
+
+**1. Scanning is reactive; protection is preventive.** A scanner can only look at a message *after* it was sent or a photo *after* it was taken. Grooming works through manipulation, pressure and trust. A child who recognises the trick, and knows they can tell a parent without getting in trouble, stops it **before** anything is sent.
+
+**2. The error rates bury the people who investigate.** About **80%** of machine-flagged reports to Swiss federal police were not criminally relevant. In an Irish investigation of reports from one year, only about **20%** actually constituted abuse material and fewer than **10%** were actionable (via EDRi). Every false alarm is police time not spent on real victims and real offenders.
+
+**3. It misses the offenders it is meant to catch.** Hash matching only finds *already-known* images, and tiny edits evade it. New material, live abuse and grooming conversations are where children are hurt, and no reliable scanner exists for those. Offenders simply move to tools that aren't scanned, while everyone else stays scanned.
+
+**4. It treats children as suspects.** Teenage "sexting" and ordinary family photos get flagged. Reporting on Meta's EU data found a large share of resulting investigations targeted **minors themselves**. A system that criminalises teenagers does not protect them.
+
+**5. It makes every child's phone less secure.** A scanner built into every device is a high-value target for hackers and hostile states. The same weakness that lets it read a message lets someone else read it. Children's data, locations and photos are exactly what criminals want.
+
+**6. Better, cheaper, proven alternatives exist.** The Parliament's own position already lists them: **targeted** investigation of suspects **with a judge's order**, fast **removal** of known material, properly funded police and hotlines, support for victims, and **prevention and education**. Hard work, yes. But work that actually reaches offenders.
+
+**7. It breaks the law that is supposed to protect us.** The EU Council's own Legal Service warned that suspicionless scanning likely violates Article 7 of the EU Charter. The European Court of Human Rights ruled in *Podchasov v. Russia* that weakening encryption for mass access breaches human rights. Abuse survivors have said blanket scanning did not help them and that private, secure channels are part of what lets victims speak up.
+
+**8. Decision-makers know the arguments.** The campaign site fightchatcontrol.eu points out that EU politicians exempt themselves from the scanning under professional-secrecy rules. If the technology were safe and proportionate, they would not need an exemption.
+
+> **The honest summary:** mass scanning protects *the appearance* of child safety. Targeted investigation, education and strong, private communication protect *actual children*.
+
+---
+
+# 🔐 Part 3: For adults, reclaim your privacy
 
 The goal is simple: **get your private life off the services that scan it, and onto tools that can't.** Pick based on who you actually need to reach. A secure app only helps if your contacts use it too.
 
@@ -159,7 +195,7 @@ Everything above runs cleanly on **GrapheneOS** and **Linux**. On GrapheneOS: Mo
 
 ---
 
-# 👪 Part 3: For parents, protect your kids yourself
+# 👪 Part 4: For parents and kids, protect yourselves
 
 **The core principle:** children, especially under-16s, should **not** have the unrestricted, adult internet. But the way to achieve that is **targeted protection at the level of the family, the device, and the network**, *not* a government scanning every citizen's private messages. **The responsibility, and the control, belongs to parents.** This is exactly the model experts and the EU Parliament favour: protect the child directly, don't surveil the whole population.
 
@@ -217,15 +253,61 @@ This model (**detect danger, don't record everything**) is exactly the principle
 - **Roblox / large game chats:** predators use in-game chat and Discord hand-offs. Use platform parental controls.
 - **Telegram:** large unmoderated public groups; treat as adult space.
 
-> ⚠️ **A crucial nuance for parents:** the safest adult messengers in Part 2 (Signal, SimpleX…) are **end-to-end encrypted and cannot be monitored**. That's the whole point of them. So for a *young child*, the answer is **not** "install Signal." It's **device + network controls + age-appropriate accounts + honest conversation**. As they mature, you loosen the controls and lean on trust. Encryption is a tool for autonomy, and you grant it as autonomy is earned.
+> ⚠️ **A crucial nuance for parents:** the safest adult messengers in Part 3 (Signal, SimpleX…) are **end-to-end encrypted and cannot be monitored**. That's the whole point of them. So for a *young child*, the answer is **not** "install Signal." It's **device + network controls + age-appropriate accounts + honest conversation**. As they mature, you loosen the controls and lean on trust. Encryption is a tool for autonomy, and you grant it as autonomy is earned.
 
-## 🕵️ Teach your kids to spot the tricks
+## 🕵️ Teach your kids to spot the tricks: Trickspotter
 
-Controls only go so far. Kids also need to *recognise* what a groomer, scammer or fake profile looks like. **[Trickspotter](https://trickspotter.org)** is a free, ad-free, game-style online-safety guide for ages 9+ (levels and badges, available in English, Dutch, German, French and Spanish, currently in beta). Teaching children to spot manipulation is protection that works without scanning anyone's private messages.
+Controls only go so far. Children also need to *recognise* what a groomer, scammer or fake profile looks like, and to know they can always come to you. That is the part no scanner can do.
+
+**[Trickspotter](https://trickspotter.org)** is a free, ad-free, game-style online-safety guide for **kids and teens from about 9 years**, with a **section for parents**. It is currently in beta.
+
+- 🎮 **Levels and badges** instead of lectures, simple language that teens don't find childish
+- 🕵️ Recognise **groomers and their tactics**, without scary or traumatic content
+- 📵 Why you **never send photos of yourself**, and what to do if someone pressures you
+- 🤖 **Deepfakes and AI**: how fake images and voices are used to trick people
+- 💬 How to **talk to a parent or trusted adult** without fear of getting in trouble
+- 🌍 Available in **English, Dutch, German, French and Spanish**
+
+**How to use it:** play through the first levels yourself, then together with your child. Ask them to teach *you* the tricks. Schools and youth workers are welcome to use it in lessons.
+
+👉 **https://trickspotter.org**
 
 ## 🧠 The bridge back to Part 1
 
 Notice what Layers 1 to 4 have in common: they protect a **specific child**, chosen by a **specific parent**, at a **proportionate** level, and none of them requires scanning **everyone else's** private messages. That's the entire argument. **Child safety and universal privacy are not enemies.** The failure of Chat Control isn't that it tries to protect kids. It's that it does so by treating 450 million Europeans as suspects, while barely touching the criminals it claims to target. There is a better way, and it starts at home.
+
+---
+
+---
+
+# 📣 Part 5: Take action now
+
+You do not have to be an expert. Pressure on the people deciding **really does** change outcomes: the Parliament rejected Chat Control 1.0 in March 2026 under public pressure, and it has pushed back on mass scanning ever since. The final text still needs several approvals, so **acting this week, and after the trilogue, matters**.
+
+## ✉️ Contact the decision-makers (2 minutes)
+
+- **[fightchatcontrol.eu](https://fightchatcontrol.eu)**: pick your concerns, customise the draft, and send it to your MEPs and national representatives. It also shows how each EU country positions itself.
+- **Tip:** a short, personal message in your own words beats a copy-paste. Mention a child you care about, or your job (journalist, lawyer, doctor, parent), and ask for **targeted, judge-ordered investigation only, no client-side scanning, no mass scanning**.
+- Ask your **own government** too: the Council decides, and the blocking minority of countries is only a few points short.
+
+## ✍️ Sign and support
+
+- **[Protecting children does not mean scanning everyone](https://www.change.org/p/protecting-children-does-not-mean-scanning-everyone)**: petition addressed to the negotiators.
+- **[Mozilla Foundation petition](https://www.mozillafoundation.org/en/campaigns/tell-the-eu-dont-break-encryption-with-chat-control/)**: defend encryption.
+- **Support the organisations doing the fighting:** [EDRi](https://edri.org), [Access Now](https://www.accessnow.org), [Liberties](https://www.liberties.eu), [Statewatch](https://www.statewatch.org), and the [EFF](https://www.eff.org).
+- **[Stop Scanning Me](https://stopscanningme.eu/en/)**: EDRi-led coalition with a legal analysis, alternatives and share material.
+
+## 🗣️ Spread the word
+
+- Use the hashtag **#ChatControl** (Patrick Breyer's team also uses **#StopScanningMe**).
+- Follow **[Patrick Breyer](https://www.patrick-breyer.de/en/posts/chat-control/)** (tracks every step), **[netzpolitik.org](https://netzpolitik.org)** and **[chat-kontrolle.eu](https://chat-kontrolle.eu)** for live updates.
+- Share this guide, and [Trickspotter](https://trickspotter.org) with parents and teachers.
+- Local-language campaign sites: [stopchatcontrol.fr](https://stopchatcontrol.fr), [chatcontrol.se](https://chatcontrol.se), [chatcontrol.dk](https://chatcontrol.dk), [chatcontrole.nl](https://chatcontrole.nl).
+
+## 🛡️ Use your rights
+
+- You can **complain to your data protection authority** if your private communication is scanned in breach of communications secrecy (Article 5 ePrivacy Directive). Find yours via the [EDPB member list](https://www.edpb.europa.eu/about-edpb/about-edpb/members_en).
+- **Vote with your feet:** move your circle to apps that cannot scan (see [Part 3](#-part-3-for-adults-reclaim-your-privacy)). Every user on a secure messenger is one less scannable conversation.
 
 ---
 
@@ -237,6 +319,7 @@ Notice what Layers 1 to 4 have in common: they protect a **specific child**, cho
 - [ ] Stopped putting sensitive things in **Gmail / Instagram DM / Discord DM / Snapchat**
 - [ ] Set up **Cryptomator** or **rclone crypt**
 - [ ] Switched 2FA from **SMS** to an **authenticator app**
+- [ ] Emailed my **MEPs** via [fightchatcontrol.eu](https://fightchatcontrol.eu)
 
 **Parents**
 - [ ] **NextDNS** parental filtering + SafeSearch + YouTube Restricted Mode
@@ -245,16 +328,7 @@ Notice what Layers 1 to 4 have in common: they protect a **specific child**, cho
 - [ ] Considered **Bark** as an alert-based safety net for older teens
 - [ ] Blocked random-chat apps; had the honest conversation
 - [ ] Played through **[Trickspotter](https://trickspotter.org)** together with your child
-
----
-
-## 📣 Want to change the law itself?
-
-- **Fight Chat Control:** MEP contact tools and live status. https://fightchatcontrol.eu
-- **Patrick Breyer** (tracks every vote). https://www.patrick-breyer.de/en/
-- **EDRi** (European Digital Rights). https://edri.org
-- **The scientists' open letters.** https://csa-scientist-open-letter.org
-- Follow the **8 December 2026** trilogue on Chat Control 2.0 and contact **your MEPs**: the final text is decided in closed-door talks, so pressure before and after matters.
+- [ ] Talked about what to do if a stranger asks for photos (no punishment for telling you)
 
 ---
 
@@ -266,7 +340,7 @@ For a far larger, categorised catalogue of privacy-respecting apps and services,
 
 ## ⚠️ Disclaimer
 
-Educational information about **lawful privacy and child-safety tools**, not legal advice, and not a guide to evading legitimate, targeted criminal investigation. Using end-to-end encryption is legal across the EU. Laws and app details change fast; **verify current status before relying on anything here.** Figures and dates reflect reporting available in **December 2026**.
+Educational information about **lawful privacy and child-safety tools**, not legal advice, and not a guide to evading legitimate, targeted criminal investigation. Using end-to-end encryption is legal across the EU. Laws and app details change fast; **verify current status before relying on anything here.** Figures and dates reflect reporting available on **7 December 2026**; details of the Council text are based on leaks and are unconfirmed.
 
 ## 📚 Key sources
 
@@ -274,7 +348,8 @@ Educational information about **lawful privacy and child-safety tools**, not leg
 - Open letters of 300 to 500+ scientists (2023 to 2025), csa-scientist-open-letter.org
 - Meta & Apple on-device detection: Meta Help Center / newsroom; Apple via WIRED, MacRumors, AppleInsider
 - Vote mechanics July 2026: Euronews, The Register, byteiota, Brussels Signal, Patrick Breyer
-- Trilogue schedule and December 2026 open letter: netzpolitik.org, chat-kontrolle.eu, EDRi
+- Trilogue schedule, Council mandate leak and December 2026 open letter: Patrick Breyer, netzpolitik.org, chat-kontrolle.eu, Tech Times (7 Dec 2026), EDRi
+- Report accuracy: Swiss federal police figures; EDRi analysis of the Irish investigation
 - Provider docs: Signal, Molly, SimpleX, Threema, Element, Briar, Proton, Tuta, Cryptomator, rclone, NextDNS, Discord Family Center, Bark
 
 ## 🤝 Contributing
