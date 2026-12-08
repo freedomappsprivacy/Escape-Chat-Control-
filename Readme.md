@@ -282,7 +282,7 @@ Notice what Layers 1 to 4 have in common: they protect a **specific child**, cho
 
 # 📣 Part 5: Take action now
 
-You do not have to be an expert. Pressure on the people deciding **really does** change outcomes: the Parliament rejected Chat Control 1.0 in March 2026 under public pressure, and it has pushed back on mass scanning ever since. The final text still needs several approvals, so **acting this week, and after the trilogue, matters**.
+You do not have to be an expert. Pressure on the people deciding **really does** change outcomes: public pressure works: the Parliament voted against extending Chat Control 1.0 in March 2026 and has pushed back on mass scanning in the Chat Control 2.0 talks. It is not a done deal, though: governments brought voluntary scanning back and it runs until April 2028, which is exactly why pressure has to continue. The final text still needs several approvals, so **acting this week, and after the trilogue, matters**.
 
 ## ✉️ Contact the decision-makers (2 minutes)
 
